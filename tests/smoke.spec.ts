@@ -447,7 +447,7 @@ test('scratchpad notes persist across reload and stopwatch counts and resets cle
   await page.getByRole('button', { name: 'Scratchpad' }).click()
   await expect(page.getByRole('textbox', { name: 'Scratchpad notes' })).toBeVisible()
   await expect(page.getByRole('group', { name: 'Problem stopwatch' })).toBeVisible()
-  const progress = page.getByRole('progressbar', { name: 'Downloading the C/C++ compiler', hidden: true })
+  const progress = page.getByRole('progressbar', { name: 'Downloading the C/C++ compiler', includeHidden: true })
   await expect(progress).toHaveAttribute('aria-valuemin', '0')
   await expect(progress).toHaveAttribute('aria-valuemax', '100')
   await expect(progress).toHaveAttribute('aria-valuenow', '0')
