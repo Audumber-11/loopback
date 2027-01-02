@@ -511,11 +511,6 @@ kbd {
   transform: translateY(-2px) scale(1.03);
 }
 
-html.kb-nav .lang-control:focus-within {
-  outline: 1.5px solid color-mix(in srgb, var(--focus) 55%, transparent);
-  outline-offset: 2px;
-}
-
 .control-prefix {
   font-family: var(--font-mono);
   font-size: 10px;
